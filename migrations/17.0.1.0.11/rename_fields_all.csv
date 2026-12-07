@@ -26,7 +26,6 @@ x_cash_purchase,cash_purchase,x_purchase.request.line.make.purchase.order
 x_cash_purchase_order,cash_purchase_order,x_purchase.request.line.make.purchase.order
 x_cbc_amount,cbc_amount,account.move.line
 x_cbc_reference,cbc_reference,hr.payslip
-x_comments,comments,x_project_task_worksheet_template_1
 x_cp_description,cp_description,x_purchase.request.line.make.purchase.order.item
 x_cp_line_id,cp_line_id,x_purchase.request.line.make.purchase.order.item
 x_cp_product_id,cp_product_id,x_purchase.request.line.make.purchase.order.item
@@ -98,7 +97,6 @@ x_pr_type,pr_type,x_purchase.request.line.make.purchase.order
 x_product_id,product_id,x_purchase.request.line.make.purchase.order.item
 x_product_qty,product_qty,x_purchase.request.line.make.purchase.order.item
 x_product_uom_id,product_uom_id,x_purchase.request.line.make.purchase.order.item
-x_project_task_id,project_task_id,x_project_task_worksheet_template_1
 x_purchase_order_id,purchase_order_id,x_purchase.request.line.make.purchase.order
 x_purchase_order_id_2,purchase_order_id_2,x_purchase.request.line.make.purchase.order
 x_purchase_request_mt_id,purchase_request_mt_id,x_purchase_request_mt_line_4ec1d
