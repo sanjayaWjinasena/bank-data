@@ -2,10 +2,13 @@ from odoo import fields, models
 
 
 class ResPartnerBank(models.Model):
-    _inherit = 'res.partner.bank'
+    _inherit = "res.partner.bank"
 
-    x_branch_code = fields.Char(
-        string='Branch Code',
+    branch_code = fields.Char(
         size=3,
-        help='3-digit CBC branch code for SLIPS transfers.',
+        help="3-digit CBC branch code for SLIPS transfers.",
     )
+
+    bank_code_1 = fields.Char(string="Bank code")
+    branch_code_1 = fields.Char(string="Branch code")
+    swift_code = fields.Char(string="SWIFT Code")
